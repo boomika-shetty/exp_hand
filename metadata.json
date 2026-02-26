@@ -1,0 +1,5 @@
+{
+  "name": "ExpressiveHands",
+  "description": "Universal Smart Glove translation system featuring real-time sign language interpretation, gamified learning, and emergency SOS functionality.",
+  "requestFramePermissions": ["bluetooth", "microphone"]
+}
